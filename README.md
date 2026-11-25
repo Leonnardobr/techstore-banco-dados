@@ -20,6 +20,6 @@ Tecnologias Utilizadas:
  GitHub
 
 
- Estrutura do Banco
+ Estrutura do Banco.
 
 
