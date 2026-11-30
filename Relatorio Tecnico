@@ -1,28 +1,38 @@
 a. O que é Git?
-
+É uma ferramenta que guarda o histórico de tudo que você muda
+nos arquivos de um projeto. Dá pra voltar no tempo, ver quem 
+mexeu no quê e trabalhar em equipe sem pisar no código dos outros.
 
 b. O que é GitHub?
-
+É um site onde você guarda seus projetos Git na nuvem.
+Serve de backup e de ponto de encontro para quem colabora,
+além de funcionar como uma espécie de vitrine do seu trabalho.
 
 c. O que é um repositório?
-
+É a "pasta" do projeto com todos os arquivos e todo o histórico de alterações.
+Pode ficar no seu computador (local) ou no GitHub (remoto).
 
 d. O que é um commit?
-
+É um "salvar com etiqueta": você registra um conjunto de mudanças com uma mensagem explicando o que fez. 
+Cada commit vira um ponto do histórico ao qual você pode voltar.
 
 e. O que é uma branch?
-
+É uma linha paralela de desenvolvimento. 
+Você cria uma branch para testar uma ideia ou fazer uma funcionalidade nova sem bagunçar a versão principal.
 
 f. O que é merge?
-
+É juntar o trabalho de uma branch em outra, geralmente trazendo a funcionalidade pronta para a branch principal.
 
 g. O que é push?
-
+É enviar seus commits do computador para o repositório remoto (GitHub).
 
 h. O que é pull?
-
+É o contrário do push: puxar as novidades do repositório remoto e atualizar a sua cópia local.
 
 i. O que é clone?
+É baixar uma cópia completa de um repositório remoto para o seu computador, com todo o histórico.
 
-
-j. Qual a importância do controle de versão no desenvolvimento de software?
+j. Qual a importância do controle de versão?
+Ele te dá segurança e organização: você desfaz erros, sabe o que mudou e quando,
+e várias pessoas trabalham juntas sem sobrescrever o trabalho umas das outras. 
+Também ajuda a testar coisas novas sem medo de quebrar o que já funciona.
